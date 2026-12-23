@@ -8,7 +8,11 @@ Belajar 662 kosakata bahasa Jepang untuk logistik dan pergudangan. Latihan pilih
 
 1. Gunakan Android 8.0 atau lebih baru dengan Android System WebView terbaru.
 2. Unduh dan buka Kotoba-Soko.apk. Periksa nama aplikasi **日本語で単語物流倉庫** sebelum memasang.
-3. Buka aplikasi dan pilih **Mulai Kuis Sekarang**. Materi tersedia tanpa internet.
+3. Buka aplikasi dan pilih **Mulai Kuis Sekarang**. APK memerlukan internet. [Buka versi web](https://kotobasoko.web.app/).
+
+## Pembaruan APK
+
+Pengguna versi 1.1 perlu memasang APK terbaru sekali tanpa menghapus versi lama. Mulai versi 1.2, pilih **Cek pembaruan APK** atau tunggu notifikasi saat membuka aplikasi. Pilih Unduh lalu Pasang. Konfirmasi izin dan pemasangan melalui Android.
 
 ## Progres belajar
 
